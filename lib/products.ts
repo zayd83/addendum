@@ -78,8 +78,8 @@ Met één PoE-kabel (Power over Ethernet) regelt u zowel stroom als data. De rob
   {
     slug: 'dahua-pdw3849',
     name: 'Dahua IPC-PDW3849P 180° Duallens',
-    priceCents: 19000,
-    priceEuros: 190,
+    priceCents: 36000,
+    priceEuros: 360,
     shortDescription: '8MP panoramacamera met 180° overzicht, TiOC technologie en ingebouwde audio.',
     longDescription: `De Dahua IPC-PDW3849P is een geavanceerde panoramacamera die twee 4MP-sensoren combineert tot één naadloos 180°-beeld. Ideaal voor ingangen, parkeerplaatsen, winkelruimten of de volledige gevel van een bedrijfspand — zonder blinde hoeken.
 
