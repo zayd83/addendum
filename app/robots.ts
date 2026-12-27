@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://addendum.nl/sitemap.xml',
+    sitemap: 'https://www.addendum-service.nl/sitemap.xml',
   }
 }
